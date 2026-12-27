@@ -1,0 +1,14 @@
+# 私密与本地文件，永不入库
+*.local.md
+.env
+.workbuddy/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 依赖与临时产物
+node_modules/
+*.log
